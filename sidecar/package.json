@@ -1,0 +1,16 @@
+{
+  "name": "0g-chat-sidecar",
+  "version": "1.0.0",
+  "description": "Sidecar that sends chat messages through 0G Compute Network's decentralized inference",
+  "main": "chat.js",
+  "type": "module",
+  "dependencies": {
+    "@0gfoundation/0g-compute-ts-sdk": "^0.8.4",
+    "ethers": "^6.13.1",
+    "dotenv": "^16.6.1",
+    "crypto-js": "^4.2.0"
+  },
+  "devDependencies": {
+    "@types/crypto-js": "^4.2.2"
+  }
+}
